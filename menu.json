@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "updated": "2026-12-24T15:58:37.189Z",
+  "sections": [
+    {
+      "id": "chicken",
+      "ar": "سلايدرز الفراخ",
+      "en": "Chicken Sliders",
+      "items": [
+        {
+          "id": "classic",
+          "ar": "دوكس كلاسيك تشيكن",
+          "en": "DUX Classic Chicken",
+          "img": "https://dux-menu.surge.sh/assets/img/classic.jpg",
+          "now": 65,
+          "was": 80,
+          "ia": [
+            "عيش",
+            "فرايد تشيكن",
+            "مايونيز",
+            "تومية",
+            "خس كابوتشا",
+            "كاتشب",
+            "خيار مخلل"
+          ],
+          "ie": [
+            "Bread",
+            "Fried chicken",
+            "Mayo",
+            "Toum",
+            "Capuchina lettuce",
+            "Ketchup",
+            "Pickled cucumber"
+          ]
+        },
+        {
+          "id": "cheeky",
+          "ar": "دوكس تشيكي تشيز",
+          "en": "DUX Chickie Cheese",
+          "img": "https://dux-menu.surge.sh/assets/img/cheeky.jpg",
+          "now": 70,
+          "was": 90,
+          "ia": [
+            "عيش",
+            "فرايد تشيكن",
+            "خس",
+            "خيار",
+            "ديناميت صوص",
+            "تشيز صوص"
+          ],
+          "ie": [
+            "Bread",
+            "Fried chicken",
+            "Lettuce",
+            "Cucumber",
+            "Dynamite sauce",
+            "Cheese sauce"
+          ]
+        },
+        {
+          "id": "ranch",
+          "ar": "دوكس تشيزي رانش",
+          "en": "DUX Cheesy Ranch",
+          "img": "https://dux-menu.surge.sh/assets/img/ranch.jpg",
+          "now": 75,
+          "was": 95,
+          "ia": [
+            "عيش",
+            "فرايد تشيكن",
+            "رانش",
+            "باربيكيو صوص",
+            "خس",
+            "خيار مخلل"
+          ],
+          "ie": [
+            "Bread",
+            "Fried chicken",
+            "Ranch",
+            "BBQ sauce",
+            "Lettuce",
+            "Pickled cucumber"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beef",
+      "ar": "سلايدرز البيف",
+      "en": "Beef Sliders",
+      "items": [
+        {
+          "id": "smash-classic",
+          "ar": "دوكس سماش كلاسيك",
+          "en": "DUX Smash Classic",
+          "img": "https://dux-menu.surge.sh/assets/img/classic-beef.jpg",
+          "now": 70,
+          "was": 95,
+          "ia": [
+            "عيش",
+            "برجر",
+            "تشيدر صوص",
+            "خيار مخلل",
+            "مايونيز",
+            "مستردة",
+            "خس",
+            "طماطم"
+          ],
+          "ie": [
+            "Bread",
+            "Burger",
+            "Cheddar sauce",
+            "Pickled cucumber",
+            "Mayo",
+            "Mustard",
+            "Lettuce",
+            "Tomato"
+          ]
+        },
+        {
+          "id": "smash-cheesy",
+          "ar": "دوكس تشيزي سماش",
+          "en": "DUX Cheesy Smash",
+          "img": "https://dux-menu.surge.sh/assets/img/cheesy-beef.jpg",
+          "now": 70,
+          "was": 95,
+          "ia": [
+            "عيش",
+            "برجر",
+            "صوص جبنة",
+            "بصل مكرمل",
+            "خيار مخلل",
+            "طماطم",
+            "خس"
+          ],
+          "ie": [
+            "Bread",
+            "Burger",
+            "Cheese sauce",
+            "Caramelized onion",
+            "Pickled cucumber",
+            "Tomato",
+            "Lettuce"
+          ]
+        },
+        {
+          "id": "smash-special",
+          "ar": "دوكس سبيشال سماش",
+          "en": "DUX Special Smash",
+          "img": "https://dux-menu.surge.sh/assets/img/special-beef.jpg",
+          "now": 80,
+          "was": 110,
+          "ia": [
+            "عيش",
+            "برجر",
+            "رانش صوص",
+            "صوص جبنة",
+            "باربيكيو صوص",
+            "حلقات بصل مكرملة",
+            "خس",
+            "خيار مخلل",
+            "طماطم"
+          ],
+          "ie": [
+            "Bread",
+            "Burger",
+            "Ranch",
+            "Cheese sauce",
+            "BBQ sauce",
+            "Caramelized onion rings",
+            "Lettuce",
+            "Pickled cucumber",
+            "Tomato"
+          ]
+        }
+      ]
+    }
+  ]
+}
