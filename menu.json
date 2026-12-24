@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24T18:38:07.763Z",
+  "updated": "2026-12-24T18:39:32.556Z",
   "brand": {
     "logo": "",
     "word": ""
@@ -268,7 +268,10 @@
       },
       "contact": null,
       "offers": [],
-      "offersTitle": null,
+      "offersTitle": {
+        "ar": "Lunch",
+        "en": "لانش"
+      },
       "offerItems": [
         {
           "id": "offer-d2mewj",
