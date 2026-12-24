@@ -269,8 +269,8 @@
       "contact": null,
       "offers": [],
       "offersTitle": {
-        "ar": "Lunch",
-        "en": "لانش"
+        "ar": "لانش",
+        "en": "Lunch"
       },
       "offerItems": [
         {
@@ -284,14 +284,14 @@
           "from": "2026-12-24T18:36:51.228Z"
         },
         {
-          "id": "offer-fm32kv",
-          "ar": "",
-          "en": "",
-          "img": "",
-          "now": null,
-          "was": null,
+          "id": "offer-2jxr2b",
+          "ar": "بوكس المدرسة: ساندوتش داكس كلاسيك وبيبسي",
+          "en": "School box: DUX Classic sandwich and Pepsi",
+          "img": "https://dux-menu.surge.sh/assets/img/classic.jpg",
+          "now": 65,
+          "was": 80,
           "days": 7,
-          "from": "2026-12-24T18:38:02.287Z"
+          "from": "2026-12-24T18:42:40.060Z"
         }
       ],
       "count": null,
