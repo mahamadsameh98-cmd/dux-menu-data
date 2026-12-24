@@ -257,8 +257,9 @@
       "ar": "داكس بوكس",
       "en": "DUX Box",
       "media": {
-        "type": "none",
-        "src": ""
+        "type": "image",
+        "src": "dux-school-2.png",
+        "poster": ""
       },
       "link": null,
       "note": {
