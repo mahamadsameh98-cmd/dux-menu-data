@@ -1,11 +1,13 @@
 {
   "version": 1,
-  "updated": "2026-12-24T18:24:16.464Z",
+  "updated": "2026-12-24T18:29:52.212Z",
   "brand": {
     "logo": "",
     "word": ""
   },
-  "contact": {},
+  "contact": {
+    "address": "المحلة الكبري"
+  },
   "copy": {
     "heroLine": {
       "ar": "menu",
