@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24T18:39:32.556Z",
+  "updated": "2026-12-24T18:52:40.323Z",
   "brand": {
     "logo": "",
     "word": ""
@@ -257,9 +257,8 @@
       "ar": "داكس بوكس",
       "en": "DUX Box",
       "media": {
-        "type": "image",
-        "src": "dux-school-2.png",
-        "poster": ""
+        "type": "none",
+        "src": ""
       },
       "link": null,
       "note": {
@@ -280,6 +279,7 @@
           "img": "",
           "now": 80,
           "was": 110,
+          "unit": "days",
           "days": 1,
           "from": "2026-12-24T18:36:51.228Z"
         },
@@ -290,6 +290,7 @@
           "img": "https://dux-menu.surge.sh/assets/img/classic.jpg",
           "now": 65,
           "was": 80,
+          "unit": "days",
           "days": 7,
           "from": "2026-12-24T18:42:40.060Z"
         }
