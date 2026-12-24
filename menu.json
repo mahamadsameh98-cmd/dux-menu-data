@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24T16:12:30.472Z",
+  "updated": "2026-12-24T16:28:00.828Z",
   "contact": {},
   "copy": {
     "heroLine": {
@@ -24,7 +24,7 @@
       "en": "Scan to open the menu"
     },
     "footLine": {
-      "ar": "المنيو الرسمي لدوكس",
+      "ar": "المنيو الرسمي لداكس",
       "en": "The official DUX menu"
     },
     "pdfLabel": {
@@ -42,8 +42,13 @@
     "contactHead": {
       "ar": "تواصل معانا",
       "en": "Find us"
+    },
+    "branchesHead": {
+      "ar": "فروعنا",
+      "en": "Our branches"
     }
   },
+  "branches": [],
   "sections": [
     {
       "id": "chicken",
@@ -52,7 +57,7 @@
       "items": [
         {
           "id": "classic",
-          "ar": "دوكس كلاسيك تشيكن",
+          "ar": "داكس كلاسيك تشيكن",
           "en": "DUX Classic Chicken",
           "img": "https://dux-menu.surge.sh/assets/img/classic.jpg",
           "now": 65,
@@ -78,7 +83,7 @@
         },
         {
           "id": "cheeky",
-          "ar": "دوكس تشيكي تشيز",
+          "ar": "داكس تشيكي تشيز",
           "en": "DUX Chickie Cheese",
           "img": "https://dux-menu.surge.sh/assets/img/cheeky.jpg",
           "now": 70,
@@ -102,7 +107,7 @@
         },
         {
           "id": "ranch",
-          "ar": "دوكس تشيزي رانش",
+          "ar": "داكس تشيزي رانش",
           "en": "DUX Cheesy Ranch",
           "img": "https://dux-menu.surge.sh/assets/img/ranch.jpg",
           "now": 75,
@@ -133,7 +138,7 @@
       "items": [
         {
           "id": "smash-classic",
-          "ar": "دوكس سماش كلاسيك",
+          "ar": "داكس سماش كلاسيك",
           "en": "DUX Smash Classic",
           "img": "https://dux-menu.surge.sh/assets/img/classic-beef.jpg",
           "now": 70,
@@ -161,7 +166,7 @@
         },
         {
           "id": "smash-cheesy",
-          "ar": "دوكس تشيزي سماش",
+          "ar": "داكس تشيزي سماش",
           "en": "DUX Cheesy Smash",
           "img": "https://dux-menu.surge.sh/assets/img/cheesy-beef.jpg",
           "now": 70,
@@ -187,7 +192,7 @@
         },
         {
           "id": "smash-special",
-          "ar": "دوكس سبيشال سماش",
+          "ar": "داكس سبيشال سماش",
           "en": "DUX Special Smash",
           "img": "https://dux-menu.surge.sh/assets/img/special-beef.jpg",
           "now": 80,
