@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24T18:35:38.736Z",
+  "updated": "2026-12-24T18:38:07.763Z",
   "brand": {
     "logo": "",
     "word": ""
@@ -269,7 +269,28 @@
       "contact": null,
       "offers": [],
       "offersTitle": null,
-      "offerItems": [],
+      "offerItems": [
+        {
+          "id": "offer-d2mewj",
+          "ar": "داكس ميني",
+          "en": "Dux mini",
+          "img": "",
+          "now": 80,
+          "was": 110,
+          "days": 1,
+          "from": "2026-12-24T18:36:51.228Z"
+        },
+        {
+          "id": "offer-fm32kv",
+          "ar": "",
+          "en": "",
+          "img": "",
+          "now": null,
+          "was": null,
+          "days": 7,
+          "from": "2026-12-24T18:38:02.287Z"
+        }
+      ],
       "count": null,
       "items": []
     }
