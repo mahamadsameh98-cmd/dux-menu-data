@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24T18:29:52.212Z",
+  "updated": "2026-12-24T18:35:38.736Z",
   "brand": {
     "logo": "",
     "word": ""
@@ -262,7 +262,10 @@
         "poster": ""
       },
       "link": null,
-      "note": null,
+      "note": {
+        "ar": "عروض خاصة لبوكس المدارس",
+        "en": "School Lunch Box Offers"
+      },
       "contact": null,
       "offers": [],
       "offersTitle": null,
