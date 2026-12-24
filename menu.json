@@ -1,6 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-12-24T16:28:00.828Z",
+  "updated": "2026-12-24T18:24:16.464Z",
+  "brand": {
+    "logo": "",
+    "word": ""
+  },
   "contact": {},
   "copy": {
     "heroLine": {
@@ -48,12 +52,22 @@
       "en": "Our branches"
     }
   },
+  "hours": [],
+  "hoursTz": "Africa/Cairo",
   "branches": [],
   "sections": [
     {
       "id": "chicken",
       "ar": "سلايدرز الفراخ",
       "en": "Chicken Sliders",
+      "media": null,
+      "link": null,
+      "note": null,
+      "contact": null,
+      "offers": [],
+      "offersTitle": null,
+      "offerItems": [],
+      "count": null,
       "items": [
         {
           "id": "classic",
@@ -79,7 +93,8 @@
             "Capuchina lettuce",
             "Ketchup",
             "Pickled cucumber"
-          ]
+          ],
+          "groups": []
         },
         {
           "id": "cheeky",
@@ -103,7 +118,8 @@
             "Cucumber",
             "Dynamite sauce",
             "Cheese sauce"
-          ]
+          ],
+          "groups": []
         },
         {
           "id": "ranch",
@@ -127,7 +143,8 @@
             "BBQ sauce",
             "Lettuce",
             "Pickled cucumber"
-          ]
+          ],
+          "groups": []
         }
       ]
     },
@@ -135,6 +152,14 @@
       "id": "beef",
       "ar": "سلايدرز البيف",
       "en": "Beef Sliders",
+      "media": null,
+      "link": null,
+      "note": null,
+      "contact": null,
+      "offers": [],
+      "offersTitle": null,
+      "offerItems": [],
+      "count": null,
       "items": [
         {
           "id": "smash-classic",
@@ -162,7 +187,8 @@
             "Mustard",
             "Lettuce",
             "Tomato"
-          ]
+          ],
+          "groups": []
         },
         {
           "id": "smash-cheesy",
@@ -188,7 +214,8 @@
             "Pickled cucumber",
             "Tomato",
             "Lettuce"
-          ]
+          ],
+          "groups": []
         },
         {
           "id": "smash-special",
@@ -218,9 +245,28 @@
             "Lettuce",
             "Pickled cucumber",
             "Tomato"
-          ]
+          ],
+          "groups": []
         }
       ]
+    },
+    {
+      "id": "daksbox",
+      "ar": "داكس بوكس",
+      "en": "DUX Box",
+      "media": {
+        "type": "image",
+        "src": "dux-school-2.png",
+        "poster": ""
+      },
+      "link": null,
+      "note": null,
+      "contact": null,
+      "offers": [],
+      "offersTitle": null,
+      "offerItems": [],
+      "count": null,
+      "items": []
     }
   ]
 }
