@@ -258,7 +258,7 @@
       "en": "DUX Box",
       "media": {
         "type": "image",
-        "src": "dux-school-2.png",
+        "src": "https://dux-menu.surge.sh/assets/img/dux-school-2.png",
         "poster": ""
       },
       "link": null,
