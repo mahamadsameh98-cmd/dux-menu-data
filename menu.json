@@ -1,6 +1,49 @@
 {
   "version": 1,
-  "updated": "2026-12-24T15:58:37.189Z",
+  "updated": "2026-12-24T16:12:30.472Z",
+  "contact": {},
+  "copy": {
+    "heroLine": {
+      "ar": "menu",
+      "en": "menu"
+    },
+    "count": {
+      "ar": "{n} ساندوتشات",
+      "en": "{n} sandwiches"
+    },
+    "more": {
+      "ar": "المكونات",
+      "en": "Details"
+    },
+    "ingLabel": {
+      "ar": "المكونات",
+      "en": "Ingredients"
+    },
+    "qrCaption": {
+      "ar": "امسح الكود تفتح المنيو",
+      "en": "Scan to open the menu"
+    },
+    "footLine": {
+      "ar": "المنيو الرسمي لدوكس",
+      "en": "The official DUX menu"
+    },
+    "pdfLabel": {
+      "ar": "حمّل المنيو PDF",
+      "en": "Download the menu (PDF)"
+    },
+    "footNote": {
+      "ar": "المنيو للعرض بس — الأوردر من التطبيق.",
+      "en": "Display menu only — orders go through the app."
+    },
+    "sheetNote": {
+      "ar": "منيو عرض — مفيش أوردر من هنا.",
+      "en": "Display menu — no ordering here."
+    },
+    "contactHead": {
+      "ar": "تواصل معانا",
+      "en": "Find us"
+    }
+  },
   "sections": [
     {
       "id": "chicken",
